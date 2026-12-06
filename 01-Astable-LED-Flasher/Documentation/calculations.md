@@ -32,9 +32,9 @@ $$
 
 **Output LOW time:**
 
-\[
+$$
 t_L = 0.693R_BC
-\]
+$$
 
 Where:
 
@@ -44,61 +44,61 @@ Where:
 
 ### HIGH Time
 
-\[
+$$
 t_H = 0.693(30k+15k)(100\mu F)
-\]
+$$
 
-\[
+$$
 \boxed{t_H \approx 3.12s}
-\]
+$$
 
 ### LOW Time
 
-\[
+$$
 t_L = 0.693(15k)(100\mu F)
-\]
+$$
 
-\[
+$$
 \boxed{t_L \approx 1.04s}
-\]
+$$
 
 ## 4. Total Period and Frequency
 
 The total period is:
 
-\[
+$$
 T=t_H+t_L
-\]
+$$
 
-\[
+$$
 T=3.12+1.04
-\]
+$$
 
-\[
+$$
 \boxed{T\approx4.16s}
-\]
+$$
 
 The oscillation frequency is:
 
-\[
+$$
 f=\frac{1}{T}
-\]
+$$
 
-\[
+$$
 \boxed{f\approx0.24Hz}
-\]
+$$
 
 ## 5. Duty Cycle
 
 The output duty cycle is calculated as:
 
-\[
+$$
 D=\frac{t_H}{t_H+t_L}\times100
-\]
+$$
 
-\[
+$$
 \boxed{D\approx75\%}
-\]
+$$
 
 This means the output remains HIGH for approximately 75% of each cycle and LOW for the remaining 25%.
 
