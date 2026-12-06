@@ -97,7 +97,7 @@ D=\frac{t_H}{t_H+t_L}\times100
 $$
 
 $$
-\boxed{D\approx75\%}
+D \approx 75\%
 $$
 
 This means the output remains HIGH for approximately 75% of each cycle and LOW for the remaining 25%.
