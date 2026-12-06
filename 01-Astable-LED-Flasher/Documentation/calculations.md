@@ -26,9 +26,9 @@ In astable mode, the HIGH and LOW time intervals are calculated using the follow
 
 **Output HIGH time:**
 
-\[
+$$
 t_H = 0.693(R_A+R_B)C
-\]
+$$
 
 **Output LOW time:**
 
